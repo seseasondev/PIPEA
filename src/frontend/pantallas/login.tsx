@@ -44,12 +44,6 @@ export function PantallaLogin({ error }: { error?: string }) {
           <p className="mt-6 max-w-[520px] text-[17px] leading-[1.7] text-[#f5dde8]">
             Consulta tus ejes, prioridades y actividades, carga tus evidencias trimestrales y revisa tu calificación.
           </p>
-          <div className="mt-11 flex max-w-[500px] gap-3.5 rounded-panel border border-white/13 bg-white/7 px-[22px] py-[18px] backdrop-blur-md">
-            <span aria-hidden="true" className="h-[30px] font-serif text-4xl font-bold leading-none text-[#f2b98d]">“</span>
-            <p className="text-sm leading-[1.55] text-[#f5dde8]">
-              Sistema Estatal Anticorrupción de Sonora: seguimiento trimestral de las organizaciones del Comité Coordinador.
-            </p>
-          </div>
         </div>
       </section>
 
