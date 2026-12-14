@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/dm-sans";
 import "@fontsource-variable/manrope";
-import "./globals.css";
+import "@/frontend/estilos/globals.css";
 
 export const metadata: Metadata = {
   title: "PIPEA",

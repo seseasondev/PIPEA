@@ -1,8 +1,8 @@
 "use server";
 
 import { headers } from "next/headers";
-import { createClient } from "@/lib/supabase/server";
-import type { EstadoForm } from "@/app/login/actions";
+import { createClient } from "@/backend/supabase/servidor";
+import type { EstadoForm } from "@/compartido/formularios";
 
 async function urlSitio() {
   if (process.env.NEXT_PUBLIC_SITE_URL) return process.env.NEXT_PUBLIC_SITE_URL.replace(/\/$/, "");

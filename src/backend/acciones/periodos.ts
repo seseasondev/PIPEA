@@ -1,9 +1,9 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { exigirRol } from "@/lib/sesion";
-import { createClient } from "@/lib/supabase/server";
-import type { EstadoForm } from "@/app/login/actions";
+import { exigirRol } from "@/backend/sesion";
+import { createClient } from "@/backend/supabase/servidor";
+import type { EstadoForm } from "@/compartido/formularios";
 
 // Las fechas se capturan en hora de Sonora (UTC-7, sin horario de verano).
 function aISO(local: string) {

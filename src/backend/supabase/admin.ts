@@ -1,6 +1,6 @@
 import "server-only";
 import { createClient } from "@supabase/supabase-js";
-import { SUPABASE_URL } from "@/lib/env";
+import { SUPABASE_URL } from "@/backend/supabase/env";
 
 // Cliente con la llave secreta: salta RLS. Úsalo SOLO en el servidor y SOLO
 // después de comprobar que quien llama es admin.
