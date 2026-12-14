@@ -1,8 +1,8 @@
 "use client";
 
 import { useActionState } from "react";
-import { Aviso, Boton, Campo, Selector } from "@/components/ui";
-import { guardarPeriodo, registrarReapertura } from "./actions";
+import { Aviso, Boton, Campo, Selector } from "@/frontend/componentes/ui";
+import { guardarPeriodo, registrarReapertura } from "@/backend/acciones/periodos";
 
 // ISO → valor de <input type="datetime-local"> en hora de Sonora (UTC-7).
 function aLocal(iso: string | null) {

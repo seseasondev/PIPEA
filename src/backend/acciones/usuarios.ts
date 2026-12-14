@@ -1,9 +1,10 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { exigirRol, type Rol } from "@/lib/sesion";
-import { createAdminClient } from "@/lib/supabase/admin";
-import type { EstadoForm } from "@/app/login/actions";
+import { exigirRol } from "@/backend/sesion";
+import type { Rol } from "@/compartido/roles";
+import { createAdminClient } from "@/backend/supabase/admin";
+import type { EstadoForm } from "@/compartido/formularios";
 
 const ROLES: Rol[] = ["admin", "evaluador", "organizacion"];
 

@@ -1,8 +1,8 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { createClient } from "@/lib/supabase/server";
-import type { EstadoForm } from "@/app/login/actions";
+import { createClient } from "@/backend/supabase/servidor";
+import type { EstadoForm } from "@/compartido/formularios";
 
 export async function cambiarContrasena(_: EstadoForm, formData: FormData): Promise<EstadoForm> {
   const nueva = String(formData.get("nueva") ?? "");

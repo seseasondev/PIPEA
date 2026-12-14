@@ -1,8 +1,8 @@
 "use client";
 
 import { useActionState, useState } from "react";
-import { Aviso, Boton, Campo, Selector } from "@/components/ui";
-import { crearUsuario } from "./actions";
+import { Aviso, Boton, Campo, Selector } from "@/frontend/componentes/ui";
+import { crearUsuario } from "@/backend/acciones/usuarios";
 
 export function FormNuevoUsuario({ organizaciones }: { organizaciones: { id: string; clave: string; nombre: string }[] }) {
   const [estado, accion, pendiente] = useActionState(crearUsuario, undefined);

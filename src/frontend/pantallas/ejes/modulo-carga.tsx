@@ -2,17 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useRef, useState, useTransition } from "react";
-import { Aviso, Boton, Tarjeta } from "@/components/ui";
-import { createClient } from "@/lib/supabase/client";
-
-export type EvidenciaVista = {
-  id: string;
-  fuente_id: string;
-  ruta_archivo: string;
-  nombre_archivo: string;
-  tamano_bytes: number | null;
-  url: string | null;
-};
+import { Aviso, Boton, Tarjeta } from "@/frontend/componentes/ui";
+import { createClient } from "@/frontend/supabase-navegador";
+import type { EvidenciaVista } from "@/compartido/evidencias";
 
 type Props = {
   editable: boolean;

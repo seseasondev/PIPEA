@@ -1,4 +1,4 @@
-import { semaforo, type ColorSemaforo } from "@/lib/semaforo";
+import { semaforo, type ColorSemaforo } from "@/compartido/semaforo";
 
 const CLASE: Record<ColorSemaforo, string> = {
   verde: "bg-verde",

@@ -9,6 +9,10 @@ por organización y trimestre (4 × 25 = 100 %), mostrada con semáforo.
 Todo dato y archivo vive en Supabase; la app no usa servicios exclusivos de Vercel,
 así que corre igual en Vercel, en Docker o en el servidor institucional.
 
+**Estructura:** el código está separado en `src/frontend` (pantallas), `src/backend`
+(consultas, acciones y sesión), `src/app` (rutas) y `supabase/migrations` (base de datos).
+Diagrama y guía de dónde hacer cada cambio en [ARQUITECTURA.md](ARQUITECTURA.md).
+
 ## Correr en local
 
 ```bash

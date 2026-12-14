@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { createClient } from "@/lib/supabase/client";
+import { createClient } from "@/frontend/supabase-navegador";
 
 // Respaldo para enlaces que traen la sesión en el fragmento (#access_token=…),
 // como hace la plantilla de correo por defecto en algunos casos.

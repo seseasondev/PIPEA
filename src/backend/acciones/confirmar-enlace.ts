@@ -2,7 +2,7 @@
 
 import { type EmailOtpType } from "@supabase/supabase-js";
 import { redirect } from "next/navigation";
-import { createClient } from "@/lib/supabase/server";
+import { createClient } from "@/backend/supabase/servidor";
 
 const TIPOS: EmailOtpType[] = ["recovery", "invite", "email", "signup", "magiclink", "email_change"];
 

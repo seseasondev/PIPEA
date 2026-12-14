@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { asignarRol } from "./actions";
+import { asignarRol } from "@/backend/acciones/usuarios";
 
 export function FormRol({
   id,

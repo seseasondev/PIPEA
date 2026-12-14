@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useActionState } from "react";
-import { Aviso, Boton, Campo } from "@/components/ui";
-import { iniciarSesion } from "./actions";
+import { Aviso, Boton, Campo } from "@/frontend/componentes/ui";
+import { iniciarSesion } from "@/backend/acciones/sesion";
 
 export function FormLogin() {
   const [estado, accion, pendiente] = useActionState(iniciarSesion, undefined);

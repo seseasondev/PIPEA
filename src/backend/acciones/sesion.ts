@@ -1,9 +1,8 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { createClient } from "@/lib/supabase/server";
-
-export type EstadoForm = { error?: string; ok?: string } | undefined;
+import { createClient } from "@/backend/supabase/servidor";
+import type { EstadoForm } from "@/compartido/formularios";
 
 export async function iniciarSesion(_: EstadoForm, formData: FormData): Promise<EstadoForm> {
   const correo = String(formData.get("correo") ?? "").trim().toLowerCase();
